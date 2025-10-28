@@ -32,7 +32,8 @@ ds\_\<candidate\_name\>/
 \- Ensure Colab notebook sharing is set to “Anyone with the link can view”.  
 \- Push the above structure and files to GitHub for final review.
 
-\#\# Author  
-\\\<Pooja  
-Phone number :  8333961114\\\>
+Author  
+Pooja  
+Phone number :  8333961114
+mail : poojateku0307@gmail.com
 
